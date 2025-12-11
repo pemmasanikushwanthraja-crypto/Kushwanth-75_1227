@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Home Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            font-size: 22px;
+        }
+
+        .icons {
+            margin-top: 30px;
+        }
+
+        .icon-btn {
+            display: inline-block;
+            margin: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            width: 120px;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+            transition: 0.2s;
+        }
+
+        .icon-btn:hover {
+            background: #ddd;
+        }
+
+        svg {
+            width: 40px;
+            height: 40px;
+        }
+
+        #output {
+            margin-top: 30px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    HOME PAGE
+</header>
+
+<div class="icons">
+    <!-- Home -->
+    <div class="icon-btn" onclick="showMessage('Home Page Opened!')">
+        <svg fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M3 12l9-9 9 9"/>
+            <path d="M9 21V12h6v9"/>
+        </svg>
+        <div>Home</div>
+    </div>
+
+    <!-- About -->
+    <div class="icon-btn" onclick="showMessage('About Page Opened!')">
+        <svg fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M6 20c2-4 10-4 12 0"/>
+        </svg>
+        <div>About</div>
+    </div>
+
+    <!-- Contact -->
+    <div class="icon-btn" onclick="showMessage('Contact Page Opened!')">
+        <svg fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 10v10H3V10"/>
+            <path d="M3 6l9 6 9-6"/>
+        </svg>
+        <div>Contact</div>
+    </div>
+</div>
+
+<div id="output"></div>
+
+<script>
+function showMessage(text) {
+    document.getElementById("output").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
